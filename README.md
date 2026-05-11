@@ -1,7 +1,6 @@
 # Complete Professional Portfolio & Resume Rewrite
 
----
-
+-
 ## 📄 PROFESSIONAL RESUME VERSION
 
 ```
